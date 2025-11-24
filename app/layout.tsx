@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=1200',
+        url: 'app/assets/1.jpeg',
         width: 1200,
         height: 630,
         alt: 'Shyama Portfolio',

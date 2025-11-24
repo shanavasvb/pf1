@@ -61,12 +61,12 @@ export default function Home() {
   const navItems = ['Home', 'About', 'Experience', 'Collaborations', 'Portfolio', 'Films', 'Contact'];
 
   const portfolioImages = [
-    { src: 'app/assets/2.jpeg', alt: 'Model shot 1' },
-    { src: 'app/assets/3.jpeg', alt: 'Model shot 2' },
-    { src: 'app/assets/4.jpeg', alt: 'Model shot 3' },
-    { src: 'app/assets/1.jpeg', alt: 'Model shot 4' },
-    { src: 'app/assets/5.jpeg', alt: 'Model shot 5' },
-    { src: 'app/assets/6.jpeg', alt: 'Model shot 6' },
+    { src: '/portfolio/2.jpeg', alt: 'Model shot 1' },
+    { src: '/portfolio/3.jpeg', alt: 'Model shot 2' },
+    { src: '/portfolio/4.jpeg', alt: 'Model shot 3' },
+    { src: '/portfolio/1.jpeg', alt: 'Model shot 4' },
+    { src: '/portfolio/5.jpeg', alt: 'Model shot 5' },
+    { src: '/portfolio/6.jpeg', alt: 'Model shot 6' },
   ];
 
   const collaborations = [
@@ -238,7 +238,7 @@ export default function Home() {
               <div className="relative aspect-[3/4] w-full max-w-md mx-auto lg:max-w-none">
                 <div className="absolute inset-0 bg-accent-light/30 translate-x-4 translate-y-4 sm:translate-x-6 sm:translate-y-6" />
                 <img
-                  src="app/assets/1.jpeg"
+                  src="/portfolio/1.jpeg"
                   alt="Shyama"
                   className="relative w-full h-full object-cover object-center"
                 />
@@ -288,7 +288,7 @@ export default function Home() {
                 className="aspect-[3/4]"
               >
                 <img
-                  src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=400"
+                  src="/portfolio/3.jpeg"
                   alt="About Shyama 1"
                   className="w-full h-full object-cover"
                 />
@@ -301,7 +301,7 @@ export default function Home() {
                 className="aspect-[3/4] mt-8"
               >
                 <img
-                  src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?w=400"
+                  src="/portfolio/2.jpeg"
                   alt="About Shyama 2"
                   className="w-full h-full object-cover"
                 />
